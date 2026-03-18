@@ -1,0 +1,51 @@
+account_id,company_name,industry,tier,csm_owner,arr,days_since_login,feature_adoption_pct,support_tickets_open,nps_score,months_to_renewal,executive_sponsor,health_score,churn_risk
+ACC-1000,Company A0,Fintech,Mid-Market,Derrick,36000.0,47,0.19,8,2,10,False,18.2,High
+ACC-1001,Company B1,Legal Tech,Enterprise,Marcus,131000.0,45,0.68,8,7,4,False,44.0,High
+ACC-1002,Company C2,Developer Tools,SMB,Derrick,15000.0,21,0.35,3,6,2,True,60.2,Medium
+ACC-1003,Company D3,Legal Tech,Mid-Market,Marcus,36000.0,29,0.58,6,2,9,False,39.0,High
+ACC-1004,Company E4,Developer Tools,Mid-Market,Marcus,23000.0,18,0.99,3,2,7,False,57.8,Medium
+ACC-1005,Company F5,HR Tech,Enterprise,Sofia,158000.0,43,0.68,9,3,9,True,44.0,High
+ACC-1006,Company G6,Developer Tools,Mid-Market,Marcus,58000.0,43,0.39,0,4,1,False,38.2,High
+ACC-1007,Company H7,HR Tech,Enterprise,Priya,281000.0,13,0.69,6,8,3,False,64.8,Medium
+ACC-1008,Company I8,Fintech,SMB,Derrick,11000.0,37,0.46,3,3,9,False,37.5,High
+ACC-1009,Company J9,Legal Tech,SMB,Derrick,15000.0,38,0.16,6,10,8,False,44.0,High
+ACC-1010,Company K10,Developer Tools,Mid-Market,Derrick,72000.0,49,0.68,1,5,7,True,54.0,Medium
+ACC-1011,Company L11,HR Tech,SMB,Marcus,12000.0,11,0.56,1,5,11,True,70.0,Low
+ACC-1012,Company M12,MarTech,SMB,Priya,12000.0,0,0.64,7,1,2,False,51.5,Medium
+ACC-1013,Company N13,Legal Tech,Enterprise,Priya,273000.0,31,0.83,8,3,3,False,44.8,High
+ACC-1014,Company O14,Developer Tools,Mid-Market,Sofia,45000.0,34,0.78,3,5,7,False,52.0,Medium
+ACC-1015,Company P15,HR Tech,Enterprise,Derrick,129000.0,14,0.63,0,2,12,True,63.8,Medium
+ACC-1016,Company Q16,HR Tech,SMB,Sofia,8000.0,42,0.54,8,3,12,False,32.0,High
+ACC-1017,Company R17,MarTech,SMB,Derrick,11000.0,27,0.47,0,2,1,False,43.2,High
+ACC-1018,Company S18,Fintech,Mid-Market,Derrick,46000.0,17,0.52,1,8,9,True,73.5,Low
+ACC-1019,Company T19,Fintech,SMB,Sofia,7000.0,31,0.53,6,1,3,False,34.2,High
+ACC-1020,Company U20,MarTech,Mid-Market,Priya,47000.0,46,1.0,8,8,3,True,64.0,Medium
+ACC-1021,Company V21,Fintech,SMB,Derrick,15000.0,3,0.15,7,9,9,True,67.8,Medium
+ACC-1022,Company W22,Legal Tech,SMB,Derrick,17000.0,25,0.21,9,4,10,True,43.8,High
+ACC-1023,Company X23,HR Tech,Mid-Market,Marcus,51000.0,13,0.7,5,4,5,False,56.0,Medium
+ACC-1024,Company Y24,Legal Tech,Mid-Market,Marcus,75000.0,39,1.0,1,2,9,True,59.5,Medium
+ACC-1025,Company Z25,Legal Tech,Enterprise,Marcus,157000.0,18,0.24,8,5,10,True,51.5,Medium
+ACC-1026,Company A26,Legal Tech,SMB,Priya,9000.0,56,0.2,8,3,5,False,16.5,High
+ACC-1027,Company B27,MarTech,SMB,Derrick,9000.0,31,0.33,0,2,11,False,37.8,High
+ACC-1028,Company C28,Fintech,Enterprise,Priya,250000.0,47,0.5,6,9,1,True,55.5,Medium
+ACC-1029,Company D29,HR Tech,Mid-Market,Derrick,54000.0,8,0.14,5,1,6,True,47.0,Medium
+ACC-1030,Company E30,Fintech,Mid-Market,Priya,72000.0,47,0.24,3,3,3,False,27.0,High
+ACC-1031,Company F31,Developer Tools,SMB,Derrick,16000.0,55,0.76,3,5,3,True,51.0,Medium
+ACC-1032,Company G32,Developer Tools,SMB,Marcus,11000.0,19,0.84,3,4,1,True,68.5,Medium
+ACC-1033,Company H33,MarTech,Mid-Market,Priya,66000.0,32,0.46,8,6,1,True,52.5,Medium
+ACC-1034,Company I34,Developer Tools,Mid-Market,Priya,22000.0,22,0.76,5,7,10,True,70.5,Low
+ACC-1035,Company J35,Fintech,Mid-Market,Marcus,20000.0,34,0.72,10,4,6,False,41.0,High
+ACC-1036,Company K36,Legal Tech,Mid-Market,Priya,27000.0,32,0.38,6,6,7,False,42.5,High
+ACC-1037,Company L37,MarTech,Enterprise,Marcus,226000.0,11,0.65,4,7,9,True,74.2,Low
+ACC-1038,Company M38,Fintech,Mid-Market,Marcus,56000.0,28,0.5,3,9,8,True,68.0,Medium
+ACC-1039,Company N39,Fintech,Mid-Market,Derrick,40000.0,48,0.31,4,4,4,True,39.8,High
+ACC-1040,Company O40,Developer Tools,Mid-Market,Sofia,70000.0,26,0.9,9,4,12,False,50.5,Medium
+ACC-1041,Company P41,Fintech,Mid-Market,Priya,20000.0,49,0.9,6,4,3,False,42.0,High
+ACC-1042,Company Q42,Legal Tech,SMB,Sofia,12000.0,33,0.99,9,6,8,False,54.2,Medium
+ACC-1043,Company R43,MarTech,SMB,Sofia,9000.0,15,0.86,4,9,8,True,82.5,Low
+ACC-1044,Company S44,HR Tech,Enterprise,Derrick,143000.0,34,0.17,2,4,7,True,45.2,Medium
+ACC-1045,Company T45,Developer Tools,Mid-Market,Derrick,47000.0,53,0.48,9,1,10,False,19.0,High
+ACC-1046,Company U46,HR Tech,SMB,Marcus,17000.0,53,0.48,8,10,4,False,42.5,High
+ACC-1047,Company V47,Developer Tools,Mid-Market,Derrick,40000.0,25,0.75,7,3,10,True,56.8,Medium
+ACC-1048,Company W48,Developer Tools,Enterprise,Marcus,174000.0,16,0.44,3,8,6,False,60.0,Medium
+ACC-1049,Company X49,Fintech,SMB,Derrick,6000.0,1,0.77,0,6,4,True,83.8,Low
